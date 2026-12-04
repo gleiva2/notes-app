@@ -13,7 +13,7 @@
     "moment": "^2.31.0",
     "vue": "^2.7.16",
     "vue-router": "^3.4.3",
-    "vuetify": "^2.7.2"
+    "vuetify": "^4.3.6"
   },
   "devDependencies": {
     "@babel/core": "^7.12.16",
